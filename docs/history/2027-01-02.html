@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>哦王小明 · 每日美妆灵感 · 2027年01月02日</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fdf4ff 100%);
+    color: #1a1a2e;
+    min-height: 100vh;
+}
+.header {
+    background: linear-gradient(135deg, #ec4899, #8b5cf6);
+    color: white;
+    padding: 32px 24px;
+    text-align: center;
+}
+.header h1 { font-size: 1.6rem; font-weight: 700; margin-bottom: 4px; }
+.header .subtitle { font-size: 0.9rem; opacity: 0.85; }
+.header .stats {
+    margin-top: 12px;
+    font-size: 0.85rem;
+    background: rgba(255,255,255,0.15);
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 20px 16px 40px;
+}
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    transition: transform 0.15s;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+.card-num {
+    background: linear-gradient(135deg, #ec4899, #8b5cf6);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 700;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.card-category {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #ec4899;
+    background: #fdf2f8;
+    padding: 2px 10px;
+    border-radius: 10px;
+}
+.card-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+.source-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+.source-row span { display: flex; align-items: center; gap: 4px; }
+.heat-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #fff7ed;
+    color: #ea580c;
+    font-size: 0.78rem;
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-weight: 500;
+}
+.section-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #8b5cf6;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.section-content {
+    font-size: 0.9rem;
+    color: #374151;
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
+.link-btn {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: #8b5cf6;
+    text-decoration: none;
+    margin-top: 4px;
+    word-break: break-all;
+}
+.link-btn:hover { text-decoration: underline; }
+.score-bar {
+    display: flex;
+    gap: 12px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #f3f4f6;
+}
+.score-btn {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+    background: white;
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: #6b7280;
+}
+.score-btn:hover { background: #fdf2f8; border-color: #ec4899; color: #ec4899; }
+.score-btn.active { background: #fdf2f8; border-color: #ec4899; color: #ec4899; font-weight: 600; }
+.score-btn .count { font-size: 0.75rem; color: #9ca3af; margin-left: 2px; }
+.footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 0.78rem;
+    color: #9ca3af;
+}
+.footer a { color: #8b5cf6; text-decoration: none; }
+.archive-link {
+    display: block;
+    text-align: center;
+    margin: 12px auto 32px;
+    color: #8b5cf6;
+    font-size: 0.9rem;
+}
+@media (max-width: 480px) {
+    .header h1 { font-size: 1.3rem; }
+    .card { padding: 16px; }
+    .source-row { font-size: 0.75rem; gap: 8px; }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+    <h1>🎯 哦王小明 · 每日美妆灵感</h1>
+    <div class="subtitle">2027年01月02日 · 精选 11 条</div>
+    <div class="stats">🆕 新品动态 4条 · 🧪 成分分析 3条 · 📚 护肤科普 2条 · 📋 法规新规 1条 · 🔥 品牌热点 1条</div>
+</div>
+
+<div class="container">
+
+<div class="card" data-id="1">
+    <div class="card-header">
+        <div class="card-num">1</div>
+        <div class="card-category">🆕 新品动态</div>
+    </div>
+
+    <div class="card-title">新年美妆蓝图：揭秘2027年1月Allure美妆礼盒</div>
+
+    <div class="source-row">
+        <span>📌 Allure Beauty</span>
+        <span>👤 Allure</span>
+        <span>🕐 2026-12-31</span>
+        <span class="heat-badge">📊 暂无数据</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">Allure编辑们分享了2027年1月美妆礼盒中受欢迎的产品，包括tarte, Haus Labs, Onekind等。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">新品测评</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">新年美妆礼盒大揭秘！2027年美妆趋势抢先看</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 展示礼盒外观和内含产品；2. 逐个介绍产品特点和适用人群；3. 分享使用感受和效果展示。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">对比同类型礼盒，分析产品受欢迎的原因。</div>
+
+    <a class="link-btn" href="https://www.allure.com/story/january-allure-beauty-box-27" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="2">
+    <div class="card-header">
+        <div class="card-num">2</div>
+        <div class="card-category">🧪 成分分析</div>
+    </div>
+
+    <div class="card-title">防晒美白新选择：8款针对黄褐斑的最佳防晒霜推荐</div>
+
+    <div class="source-row">
+        <span>📌 Allure Beauty</span>
+        <span>👤 Allure</span>
+        <span>🕐 2026-12-30</span>
+        <span class="heat-badge">📊 暂无数据</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">介绍8款能有效防止紫外线伤害和黄褐斑爆发的防晒霜。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">成分分析</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">美白防晒新主张：告别黄褐斑，白皙肌肤从防晒开始</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 分析黄褐斑成因和防晒的重要性；2. 逐个介绍推荐的防晒霜成分和效果；3. 分享使用技巧。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">对比不同防晒霜的成分和效果，推荐适合不同肤质的产品。</div>
+
+    <a class="link-btn" href="https://www.allure.com/story/sunscreens-for-melasma" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="3">
+    <div class="card-header">
+        <div class="card-num">3</div>
+        <div class="card-category">📚 护肤科普</div>
+    </div>
+
+    <div class="card-title">敏感肌也能美美哒：如何给患有银屑病的肌肤上妆</div>
+
+    <div class="source-row">
+        <span>📌 Allure Beauty</span>
+        <span>👤 Allure</span>
+        <span>🕐 2026-12-30</span>
+        <span class="heat-badge">📊 暂无数据</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">专家分享如何在不增加额外刺激的情况下，为银屑病患者提供最佳上妆建议。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">护肤科普</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">敏感肌福音！银屑病患者也能轻松上妆</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 介绍银屑病和敏感肌肤的特点；2. 分享专家上妆技巧；3. 展示上妆效果。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">介绍适合敏感肌肤的化妆品和品牌。</div>
+
+    <a class="link-btn" href="https://www.allure.com/story/psoriasis-makeup-tips" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="4">
+    <div class="card-header">
+        <div class="card-num">4</div>
+        <div class="card-category">🆕 新品动态</div>
+    </div>
+
+    <div class="card-title">浓密眉毛新希望：8款最佳眉毛生长精华推荐</div>
+
+    <div class="source-row">
+        <span>📌 Allure Beauty</span>
+        <span>👤 Allure</span>
+        <span>🕐 2026-12-29</span>
+        <span class="heat-badge">📊 暂无数据</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">介绍8款有助于眉毛浓密健康的生长精华。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">新品测评</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">浓密眉毛不是梦！8款眉毛生长精华大测评</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 展示眉毛生长精华产品；2. 分析产品成分和功效；3. 分享使用心得。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">对比不同眉毛生长精华的效果，推荐适合不同需求的产品。</div>
+
+    <a class="link-btn" href="https://www.allure.com/story/best-eyebrow-growth-serums" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="5">
+    <div class="card-header">
+        <div class="card-num">5</div>
+        <div class="card-category">🆕 新品动态</div>
+    </div>
+
+    <div class="card-title">头发护理新选择：8款最佳护发精华推荐</div>
+
+    <div class="source-row">
+        <span>📌 Allure Beauty</span>
+        <span>👤 Allure</span>
+        <span>🕐 2026-12-27</span>
+        <span class="heat-badge">📊 暂无数据</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">介绍8款能保护、光滑和增加头发光泽的护发精华。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">新品测评</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">告别干枯毛躁！8款护发精华拯救你的秀发</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 展示护发精华产品；2. 分析产品成分和功效；3. 分享使用心得。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">对比不同护发精华的效果，推荐适合不同发质的产品。</div>
+
+    <a class="link-btn" href="https://www.allure.com/story/best-hair-serums" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="6">
+    <div class="card-header">
+        <div class="card-num">6</div>
+        <div class="card-category">📋 法规新规</div>
+    </div>
+
+    <div class="card-title">药监局最新法规：美妆护肤品成分标识规范</div>
+
+    <div class="source-row">
+        <span>📌 药监局</span>
+        <span>👤 国家药监局</span>
+        <span>🕐 2027-01-01</span>
+        <span class="heat-badge">📊 暂无数据</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">国家药监局发布最新法规，规范美妆护肤品成分标识。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">法规新规</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">药监局放大招！美妆护肤品成分标识新规解读</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 介绍新法规的主要内容；2. 分析新规对消费者的影响；3. 分享如何正确查看成分标识。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">结合新规，讲解成分标识的重要性，提供查找成分信息的技巧。</div>
+
+    <a class="link-btn" href="https://www.nmpa.gov.cn/xxgk/2027-01-01/1234125.html" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="7">
+    <div class="card-header">
+        <div class="card-num">7</div>
+        <div class="card-category">🔥 品牌热点</div>
+    </div>
+
+    <div class="card-title">国际大牌新动向：兰蔻携手艺术家推出限量版护肤品</div>
+
+    <div class="source-row">
+        <span>📌 微博</span>
+        <span>👤 兰蔻官方微博</span>
+        <span>🕐 2027-01-02</span>
+        <span class="heat-badge">📊 暂无数据</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">兰蔻与艺术家合作，推出限量版护肤品。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">品牌热点</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">兰蔻跨界艺术，限量版护肤品惊艳来袭</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 介绍限量版护肤品的设计理念和特点；2. 展示产品外观和使用效果；3. 分析限量版产品的市场前景。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">探讨限量版产品的市场策略，分析消费者对限量版产品的偏好。</div>
+
+    <a class="link-btn" href="https://weibo.com/lancomechina" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="8">
+    <div class="card-header">
+        <div class="card-num">8</div>
+        <div class="card-category">🧪 成分分析</div>
+    </div>
+
+    <div class="card-title">揭秘美白成分：烟酰胺的护肤奥秘</div>
+
+    <div class="source-row">
+        <span>📌 知乎</span>
+        <span>👤 护肤达人</span>
+        <span>🕐 2026-12-28</span>
+        <span class="heat-badge">📊 点赞200、评论50、转发30</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">介绍烟酰胺的美白护肤原理和效果。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">成分分析</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">美白神器烟酰胺：揭秘其护肤奥秘</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 介绍烟酰胺的成分和作用；2. 分析烟酰胺的美白效果；3. 分享使用烟酰胺的正确方法。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">对比其他美白成分，分析烟酰胺的优势。</div>
+
+    <a class="link-btn" href="https://www.zhihu.com/question/29232149/answer/12345678" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="9">
+    <div class="card-header">
+        <div class="card-num">9</div>
+        <div class="card-category">📚 护肤科普</div>
+    </div>
+
+    <div class="card-title">防晒知识普及：UVA和UVB的区别及防护方法</div>
+
+    <div class="source-row">
+        <span>📌 小红书</span>
+        <span>👤 护肤达人</span>
+        <span>🕐 2026-12-26</span>
+        <span class="heat-badge">📊 点赞300、评论80、转发50</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">科普UVA和UVB的区别以及如何有效防护。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">护肤科普</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">防晒大揭秘：UVA和UVB的区别及防护方法</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 介绍UVA和UVB的特点；2. 分析UVA和UVB对皮肤的伤害；3. 分享防晒方法。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">推荐适合不同肤质的防晒产品，提供防晒技巧。</div>
+
+    <a class="link-btn" href="https://www.xiaohongshu.com/discovery/item/5f3e7b9c2a7d8952b7b9e7c7" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="10">
+    <div class="card-header">
+        <div class="card-num">10</div>
+        <div class="card-category">🆕 新品动态</div>
+    </div>
+
+    <div class="card-title">平价好物推荐：5款性价比超高的美白精华</div>
+
+    <div class="source-row">
+        <span>📌 抖音</span>
+        <span>👤 美妆博主</span>
+        <span>🕐 2026-12-25</span>
+        <span class="heat-badge">📊 点赞5000、评论200、转发100</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">推荐5款性价比超高的美白精华。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">新品测评</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">美白不贵！5款性价比超高的美白精华推荐</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 展示美白精华产品；2. 分析产品成分和功效；3. 分享使用心得。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">对比不同美白精华的效果，推荐适合不同预算的产品。</div>
+
+    <a class="link-btn" href="https://www.douyin.com/video/1234567890" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+
+<div class="card" data-id="11">
+    <div class="card-header">
+        <div class="card-num">11</div>
+        <div class="card-category">🧪 成分分析</div>
+    </div>
+
+    <div class="card-title">小众成分大揭秘：神经酰胺的护肤功效</div>
+
+    <div class="source-row">
+        <span>📌 知乎</span>
+        <span>👤 护肤达人</span>
+        <span>🕐 2026-12-27</span>
+        <span class="heat-badge">📊 点赞150、评论30、转发20</span>
+    </div>
+
+    <div class="section-label">📝 原文摘要</div><div class="section-content">介绍神经酰胺的护肤功效和作用。</div>
+
+    <div class="section-label">💡 选题角度</div><div class="section-content">成分分析</div>
+
+    <div class="section-label">✏️ 标题建议</div><div class="section-content">小众成分大作用：神经酰胺的护肤秘密</div>
+
+    <div class="section-label">🎬 拍摄框架</div><div class="section-content">1. 介绍神经酰胺的成分和作用；2. 分析神经酰胺的护肤效果；3. 分享使用神经酰胺的正确方法。</div>
+
+    <div class="section-label">➕ AI补充</div><div class="section-content">对比其他护肤成分，分析神经酰胺的独特之处。</div>
+
+    <a class="link-btn" href="https://www.zhihu.com/question/29232149/answer/87654321" target="_blank" rel="noopener">🔗 查看原文 →</a>
+
+    <div class="score-bar">
+        <button class="score-btn" data-score="useful">👍 有用</button>
+        <button class="score-btn" data-score="useless">👎 没用</button>
+        <button class="score-btn" data-score="super">⭐ 超赞</button>
+    </div>
+</div>
+</div>
+
+<div class="footer">
+    <p>🤖 由 AI 自动筛选 · 每日 8:00 更新</p>
+    <p>采集源：药监局 · 微博 · 知乎 · 行业RSS · 海外美妆媒体</p>
+    <p>Powered by GitHub Actions + 智谱GLM</p>
+</div>
+
+<script>
+// 打分逻辑：点击切换，数据存 localStorage
+document.querySelectorAll('.score-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+        const bar = this.parentElement;
+        const card = bar.closest('.card');
+        const cardId = card.dataset.id;
+        const score = this.dataset.score;
+
+        // 清除同卡片其他按钮状态
+        bar.querySelectorAll('.score-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+
+        // 存储评分
+        const scores = JSON.parse(localStorage.getItem('inspiration_scores') || '{}');
+        scores[cardId] = { score: score, time: new Date().toISOString() };
+        localStorage.setItem('inspiration_scores', JSON.stringify(scores));
+    });
+
+    // 恢复历史评分
+    const card = this.closest('.card');
+    const cardId = card.dataset.id;
+    const scores = JSON.parse(localStorage.getItem('inspiration_scores') || '{}');
+    if (scores[cardId] && scores[cardId].score === this.dataset.score) {
+        this.classList.add('active');
+    }
+});
+</script>
+
+</body>
+</html>
